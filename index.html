@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Let Them Cook</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/letthemcook-game/assets/ui/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="180x180" href="/letthemcook-game/assets/ui/favicon/icon-180.png">
+  <link rel="apple-touch-icon" href="/letthemcook-game/assets/ui/favicon/icon-180.png">
+  <script type="module" crossorigin src="/letthemcook-game/assets/index-Cmvqp9_k.js"></script>
+  <link rel="stylesheet" crossorigin href="/letthemcook-game/assets/index-D8_Mz2nZ.css">
+</head>
+<body>
+  <div id="backdrop" aria-hidden="true" hidden></div>
+  <div id="bar">
+    <div class="grp" id="speeds"><span data-say="page.bar.speed"></span>
+      <button data-speed="0" aria-pressed="false" data-say-label="page.bar.pause" data-icon="pause"></button>
+      <button data-speed="1" aria-pressed="true" data-say="page.bar.speed1"></button>
+      <button data-speed="2" aria-pressed="false" data-say="page.bar.speed2"></button>
+      <button data-speed="4" aria-pressed="false" data-say="page.bar.speed4"></button>
+    </div>
+    <div class="grp" id="zooms"><span data-say="page.bar.view"></span>
+      <button data-zoom="-1" data-say-label="page.bar.zoomOut" data-icon="minus"></button>
+      <button data-zoom="1" data-say-label="page.bar.zoomIn" data-icon="plus"></button>
+    </div>
+    <label><input type="checkbox" id="grid"> <span data-say="page.bar.grid"></span></label>
+    <button id="settings-open" data-icon="gear" data-say-label="page.bar.settings" data-say-title="page.bar.settings"></button>
+    <button id="sound-toggle" data-say-label="page.bar.sound" data-say-title="page.bar.sound"></button>
+    <nav id="dock" data-say-label="page.dock.label">
+        <button id="staff-toggle" class="tile" aria-pressed="false" data-say-title="page.dock.staff" data-say-label="page.dock.staff"><img src="/letthemcook-game/assets/ui/icons/staff.png" alt=""><span data-say="page.dock.staff"></span></button>
+        <button id="plan-toggle" class="tile" aria-pressed="false" data-say-title="page.dock.tables" data-say-label="page.dock.tables"><img src="/letthemcook-game/assets/ui/icons/tables.png" alt=""><span data-say="page.dock.tables"></span></button>
+        <button id="build-toggle" class="tile" aria-pressed="false" data-say-title="page.dock.furniture" data-say-label="page.dock.furniture"><img src="/letthemcook-game/assets/ui/icons/furniture.png" alt=""><span data-say="page.dock.furniture"></span></button>
+        <button id="decor-toggle" class="tile" aria-pressed="false" data-say-title="page.dock.decor" data-say-label="page.dock.decor"><img src="/letthemcook-game/assets/ui/icons/decor.png" alt=""><span data-say="page.dock.decor"></span></button>
+        <button id="adverts-toggle" class="tile" aria-pressed="false" data-say-title="page.dock.adverts" data-say-label="page.dock.adverts"><img src="/letthemcook-game/assets/ui/icons/megaphone.png" alt=""><span data-say="page.dock.adverts"></span></button>
+        <button id="menu-toggle" class="tile" aria-pressed="false" data-say-title="page.dock.menu" data-say-label="page.dock.menu"><img src="/letthemcook-game/assets/ui/icons/menu.png" alt=""><span data-say="page.dock.menu"></span></button>
+        <button id="stars-toggle" class="tile" aria-pressed="false" data-say-title="page.dock.stars" data-say-label="page.dock.stars"><img src="/letthemcook-game/assets/ui/icons/rating.png" alt=""><span data-say="page.dock.stars"></span></button>
+      </nav>
+    <button id="new-game"></button>
+  </div>
+  <div id="stage"><canvas id="game"></canvas></div>
+  <div id="pause-strip" role="status" hidden>
+    <span data-icon="pause"></span><span data-say="page.pause.placing"></span>
+    <button id="pause-resume" data-say="page.pause.resume"></button>
+  </div>
+
+  <section id="panel" class="window" data-say-label="page.status.label">
+    <header id="panel-handle"><span class="title-line"><span><span id="hud-place"></span> · <span id="hud-country-title"></span></span><span id="hud-stars"></span></span></header>
+    <div class="panel-body">
+      <div class="place">
+        <div class="badge" id="hud-badge"></div>
+        <div id="hud-country"></div>
+      </div>
+      <div class="when">
+        <div id="hud-date"></div>
+        <div id="hud-time" class="clock">10:00</div>
+      </div>
+      <dl class="figures">
+        <dt data-say="page.status.money"></dt><dd id="hud-money"></dd>
+        <dt data-say="page.status.customers"></dt><dd id="hud-customers"></dd>
+        <dt data-say="page.status.revenue"></dt><dd id="hud-revenue"></dd>
+        <dt data-say="page.status.rating"></dt><dd id="hud-rating">–</dd>
+        <dt data-say="page.status.atmosphere"></dt><dd id="hud-atmosphere">–</dd>
+        <dt data-say="page.status.popularity"></dt><dd id="hud-popularity"></dd>
+      </dl>
+    </div>
+    <p id="hud-message" role="status"></p>
+  </section>
+
+  <section id="staff-panel" class="window" data-say-label="page.windows.staff" hidden>
+    <header id="staff-handle"><span data-say="page.windows.staff"></span><button class="close" data-close="staff-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="staff-body" class="window-body"></div>
+  </section>
+
+  <section id="build-panel" class="window" data-say-label="page.windows.build" hidden>
+    <header id="build-handle"><span data-say="page.windows.buildTitle"></span><button class="close" data-close="build-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="build-body" class="window-body"></div>
+  </section>
+
+  <section id="menu-panel" class="window" data-say-label="page.windows.menu" hidden>
+    <header id="menu-handle"><span data-say="page.windows.menu"></span><button class="close" data-close="menu-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="menu-body" class="window-body"></div>
+  </section>
+
+  <section id="table-panel" class="window" data-say-label="page.windows.table" hidden>
+    <header id="table-handle"><span data-say="page.windows.table"></span><button class="close" id="table-close" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="table-body" class="window-body"></div>
+  </section>
+
+  <section id="plan-panel" class="window" data-say-label="page.windows.plan" hidden>
+    <header id="plan-handle"><span data-say="page.windows.plan"></span><button class="close" data-close="plan-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="plan-body" class="window-body"></div>
+  </section>
+
+  <section id="decor-panel" class="window" data-say-label="page.windows.decorTitle" hidden>
+    <header id="decor-handle"><span data-say="page.windows.decorTitle"></span><button class="close" data-close="decor-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="decor-body" class="window-body"></div>
+  </section>
+
+  <!-- 一般設定 is reached from the 一般營業設定 (gear) and 打烊 windows; its toggle has no tile -->
+  <button id="settings-toggle" hidden aria-pressed="false"></button>
+  <section id="settings-panel" class="window" data-say-label="page.windows.settings" hidden>
+    <header id="settings-handle"><span data-say="page.windows.settings"></span><button class="close" data-close="settings-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="settings-body" class="window-body"></div>
+  </section>
+
+  <!-- 清掃 is reached from the 一般營業設定 (gear) and 打烊 windows; its toggle has no tile -->
+  <button id="cleaning-toggle" hidden aria-pressed="false"></button>
+  <section id="cleaning-panel" class="window" data-say-label="page.windows.cleaning" hidden>
+    <header id="cleaning-handle"><span data-say="page.windows.cleaning"></span><button class="close" data-close="cleaning-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="cleaning-body" class="window-body"></div>
+  </section>
+
+  <!-- 廣告 has a tile in the top bar, and is a tab of the 一般營業設定 (gear) and 打烊 windows -->
+  <section id="adverts-panel" class="window" data-say-label="page.windows.adverts" hidden>
+    <header id="adverts-handle"><span data-say="page.windows.adverts"></span><button class="close" data-close="adverts-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="adverts-body" class="window-body"></div>
+  </section>
+
+  <!-- 融資 is reached from the 一般營業設定 (gear) and 打烊 windows; its toggle has no tile -->
+  <button id="loans-toggle" hidden aria-pressed="false"></button>
+  <section id="loans-panel" class="window" data-say-label="page.windows.loans" hidden>
+    <header id="loans-handle"><span data-say="page.windows.loans"></span><button class="close" data-close="loans-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="loans-body" class="window-body"></div>
+  </section>
+
+  <section id="stars-panel" class="window" data-say-label="page.windows.stars" hidden>
+    <header id="stars-handle"><span data-say="page.windows.stars"></span><button class="close" data-close="stars-toggle" data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div id="stars-body" class="window-body"></div>
+  </section>
+
+  <section id="report-panel" class="window" role="dialog" data-say-label="page.windows.report" hidden>
+    <header><span data-say="page.windows.report"></span></header>
+    <div id="report-body" class="window-body"></div>
+    <div class="closing-actions"><button id="report-ok" class="primary" data-say="page.windows.ok"></button></div>
+  </section>
+
+  <section id="closing-panel" class="window" role="dialog" data-say-label="page.windows.closing" hidden>
+    <header><span id="closing-title" data-say="page.windows.closing"></span><button class="close" id="closing-close" hidden data-say-label="page.windows.close" data-icon="close"></button></header>
+    <div class="window-body closing-tabs">
+      <div class="tabs">
+        <button data-show="" aria-pressed="true" data-say="page.closingTabs.today" id="closing-today"></button>
+        <button data-show="staff" aria-pressed="false" data-say="page.closingTabs.staff"></button>
+        <button data-show="build" aria-pressed="false" data-say="page.closingTabs.furniture"></button>
+        <button data-show="settings" aria-pressed="false" data-say="page.closingTabs.decor"></button>
+        <button data-show="menu" aria-pressed="false" data-say="page.closingTabs.menu"></button>
+        <button data-show="cleaning" aria-pressed="false" data-say="page.closingTabs.cleaning"></button>
+        <button data-show="adverts" aria-pressed="false" data-say="page.closingTabs.adverts"></button>
+        <button data-show="loans" aria-pressed="false" data-say="page.closingTabs.loans"></button>
+      </div>
+    </div>
+    <div id="closing-body" class="window-body"></div>
+    <div id="closing-host"></div>
+    <div class="closing-actions" id="closing-actions">
+      <button id="closing-ok" data-ok="1" class="primary" data-say="page.closingTabs.nextDay"></button>
+    </div>
+  </section>
+
+  <section id="reset-panel" class="window" role="dialog" aria-labelledby="reset-title" hidden>
+    <header><span id="reset-title"></span><button class="close" id="reset-close" data-icon="close" data-say-label="page.windows.close"></button></header>
+    <div class="window-body"><p id="reset-what" class="muted" hidden></p><p id="reset-text"></p></div>
+    <div class="closing-actions">
+      <button id="reset-cancel"></button>
+      <button id="reset-ok" class="primary"></button>
+    </div>
+  </section>
+
+  <div id="title-screen" hidden>
+    <canvas id="title-effects" aria-hidden="true"></canvas>
+    <img id="title-logo" src="/letthemcook-game/assets/ui/title/logo.webp" alt="">
+    <div id="title-actions" class="closing-actions"></div>
+    <section id="title-setup" class="window" role="dialog" hidden></section>
+  </div>
+
+  <section id="reviews-box" class="window" data-say-label="page.status.reviews">
+    <header><span data-say="page.status.reviews"></span></header>
+    <ul id="reviews"></ul>
+  </section>
+</body>
+</html>

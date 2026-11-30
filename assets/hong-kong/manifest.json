@@ -1,0 +1,1781 @@
+{
+  "pack": "hong-kong",
+  "detail": 2,
+  "characters": {
+    "waiter": {
+      "file": "characters/waiter.webp",
+      "cell": [
+        48,
+        80
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        78.5,
+        79,
+        79,
+        78.5,
+        79,
+        79,
+        77.5,
+        78,
+        78,
+        77.5,
+        78,
+        78
+      ]
+    },
+    "waitress": {
+      "file": "characters/waitress.webp",
+      "cell": [
+        43,
+        76
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        74.5,
+        73,
+        73,
+        75,
+        73.5,
+        73.5,
+        73,
+        71,
+        71,
+        72.5,
+        72.5,
+        72.5
+      ]
+    },
+    "glasses-waiter": {
+      "file": "characters/glasses-waiter.webp",
+      "cell": [
+        42,
+        79
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        78.5,
+        77.5,
+        77.5,
+        78,
+        77.5,
+        77.5,
+        77.5,
+        77,
+        76.5,
+        77,
+        76.5,
+        76.5
+      ]
+    },
+    "bowl-cut-waiter": {
+      "file": "characters/bowl-cut-waiter.webp",
+      "cell": [
+        44,
+        76
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        74.5,
+        74.5,
+        74.5,
+        74.5,
+        74.5,
+        74.5
+      ]
+    },
+    "curly-waitress": {
+      "file": "characters/curly-waitress.webp",
+      "cell": [
+        46,
+        78
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        77.5,
+        77,
+        77,
+        77.5,
+        77,
+        77,
+        76.5,
+        76,
+        76,
+        76,
+        76,
+        76
+      ]
+    },
+    "moustache-waiter": {
+      "file": "characters/moustache-waiter.webp",
+      "cell": [
+        50,
+        79
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        78.5,
+        78,
+        78,
+        78.5,
+        78,
+        78,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ]
+    },
+    "ponytail-waitress": {
+      "file": "characters/ponytail-waitress.webp",
+      "cell": [
+        39,
+        78
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        77,
+        76,
+        76,
+        77,
+        76,
+        76,
+        75.5,
+        75,
+        75,
+        75.5,
+        75,
+        75
+      ]
+    },
+    "silver-waiter": {
+      "file": "characters/silver-waiter.webp",
+      "cell": [
+        41,
+        73
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        69.5,
+        69.5,
+        69.5,
+        69.5,
+        69.5,
+        69.5
+      ]
+    },
+    "cashier": {
+      "file": "characters/cashier.webp",
+      "cell": [
+        47,
+        74
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "ring",
+        "change",
+        "thanks"
+      ],
+      "heights": [
+        73.5,
+        73.5,
+        73.5,
+        72.5,
+        73.5,
+        69,
+        71,
+        71.5,
+        72,
+        70,
+        71.5,
+        63.5
+      ]
+    },
+    "chef": {
+      "file": "characters/chef.webp",
+      "cell": [
+        70,
+        85
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "pour",
+        "stir",
+        "hand-over"
+      ],
+      "heights": [
+        83.5,
+        83,
+        83,
+        84.5,
+        84.5,
+        83.5,
+        83,
+        81.5,
+        81.5,
+        83,
+        82,
+        81.5
+      ]
+    },
+    "plump-chef": {
+      "file": "characters/plump-chef.webp",
+      "cell": [
+        59,
+        76
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "pour",
+        "stir",
+        "hand-over"
+      ],
+      "heights": [
+        74,
+        75,
+        74.5,
+        75,
+        74.5,
+        75,
+        73.5,
+        75,
+        74.5,
+        73,
+        72,
+        73.5
+      ]
+    },
+    "office-lady": {
+      "file": "characters/office-lady.webp",
+      "cell": [
+        42,
+        76
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "sit",
+        "sit-drink",
+        "sit-call"
+      ],
+      "heights": [
+        74.5,
+        74.5,
+        74.5,
+        68,
+        68,
+        68,
+        75.5,
+        75,
+        75,
+        66.5,
+        66.5,
+        66.5
+      ],
+      "seated": {
+        "file": "characters/office-lady-seated.webp",
+        "cell": [
+          66,
+          70.5
+        ],
+        "poses": [
+          "sit",
+          "sit-drink",
+          "sit-call"
+        ],
+        "seat": [
+          33,
+          50
+        ],
+        "drawnSeat": 13.2,
+        "drawnWidth": 26.5,
+        "legDrop": 19.7,
+        "build": "woman"
+      }
+    },
+    "regular": {
+      "file": "characters/regular.webp",
+      "cell": [
+        46,
+        75
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "sit",
+        "sit-read",
+        "sit-drink"
+      ],
+      "heights": [
+        74,
+        74,
+        74,
+        70.5,
+        70.5,
+        71.5,
+        71.5,
+        72.5,
+        72.5,
+        69.5,
+        69.5,
+        69.5
+      ],
+      "seated": {
+        "file": "characters/regular-seated.webp",
+        "cell": [
+          56,
+          76
+        ],
+        "poses": [
+          "sit",
+          "sit-read",
+          "sit-drink"
+        ],
+        "seat": [
+          28,
+          57
+        ],
+        "drawnSeat": 9.3,
+        "drawnWidth": 30.7,
+        "legDrop": 18.3,
+        "build": "elder"
+      }
+    },
+    "schoolboy": {
+      "file": "characters/schoolboy.webp",
+      "cell": [
+        39,
+        68
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "sit",
+        "sit-drink",
+        "sit-call"
+      ],
+      "heights": [
+        67.5,
+        66,
+        66,
+        62.5,
+        63.5,
+        63.5,
+        65,
+        63,
+        63,
+        62.5,
+        62.5,
+        62
+      ],
+      "seated": {
+        "file": "characters/schoolboy-seated.webp",
+        "cell": [
+          62,
+          65
+        ],
+        "poses": [
+          "sit",
+          "sit-drink",
+          "sit-call"
+        ],
+        "seat": [
+          31,
+          46
+        ],
+        "drawnSeat": 13.8,
+        "drawnWidth": 25.0,
+        "legDrop": 18.2,
+        "build": "child"
+      }
+    },
+    "housewife": {
+      "file": "characters/housewife.webp",
+      "cell": [
+        46,
+        77
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "sit",
+        "sit-drink",
+        "sit-call"
+      ],
+      "heights": [
+        76.5,
+        75,
+        75,
+        68,
+        69,
+        69.5,
+        73,
+        72.5,
+        73.5,
+        65,
+        65.5,
+        66
+      ],
+      "seated": {
+        "file": "characters/housewife-seated.webp",
+        "cell": [
+          56,
+          71
+        ],
+        "poses": [
+          "sit",
+          "sit-drink",
+          "sit-call"
+        ],
+        "seat": [
+          28,
+          52
+        ],
+        "drawnSeat": 11.7,
+        "drawnWidth": 29.8,
+        "legDrop": 18.2,
+        "build": "woman"
+      }
+    },
+    "clerk": {
+      "file": "characters/clerk.webp",
+      "cell": [
+        43,
+        78
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "sit",
+        "sit-drink",
+        "sit-call"
+      ],
+      "heights": [
+        77.5,
+        76.5,
+        77,
+        69,
+        70,
+        70.5,
+        77,
+        77,
+        77,
+        72,
+        73,
+        73
+      ],
+      "seated": {
+        "file": "characters/clerk-seated.webp",
+        "cell": [
+          66,
+          76
+        ],
+        "poses": [
+          "sit",
+          "sit-drink",
+          "sit-call"
+        ],
+        "seat": [
+          33,
+          59
+        ],
+        "drawnSeat": 10.5,
+        "drawnWidth": 28.2,
+        "legDrop": 15.8,
+        "build": "man"
+      }
+    },
+    "dock-worker": {
+      "file": "characters/dock-worker.webp",
+      "cell": [
+        49,
+        79
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "sit",
+        "sit-drink",
+        "sit-call"
+      ],
+      "heights": [
+        77,
+        78,
+        78,
+        72.5,
+        74,
+        74,
+        78.5,
+        78,
+        78.5,
+        68.5,
+        69.5,
+        69
+      ],
+      "seated": {
+        "file": "characters/dock-worker-seated.webp",
+        "cell": [
+          68,
+          76
+        ],
+        "poses": [
+          "sit",
+          "sit-drink",
+          "sit-call"
+        ],
+        "seat": [
+          34,
+          55
+        ],
+        "drawnSeat": 14.3,
+        "drawnWidth": 27.3,
+        "legDrop": 20.2,
+        "build": "stocky"
+      }
+    },
+    "qipao-waitress": {
+      "file": "characters/qipao-waitress.webp",
+      "cell": [
+        42,
+        82
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        80.5,
+        81,
+        81,
+        80.5,
+        80.5,
+        81,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ]
+    },
+    "gown-waiter": {
+      "file": "characters/gown-waiter.webp",
+      "cell": [
+        40,
+        79
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        77,
+        77,
+        77,
+        77.5,
+        77,
+        77,
+        78,
+        77,
+        77,
+        77,
+        77,
+        77.5
+      ]
+    },
+    "braid-waitress": {
+      "file": "characters/braid-waitress.webp",
+      "cell": [
+        37,
+        76
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        75.5,
+        75.5,
+        75.5,
+        75.5,
+        75.5,
+        75.5,
+        74.5,
+        74,
+        74,
+        74.5,
+        74,
+        74
+      ]
+    },
+    "bun-waitress": {
+      "file": "characters/bun-waitress.webp",
+      "cell": [
+        47,
+        84
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        83,
+        82.5,
+        82.5,
+        82.5,
+        82.5,
+        83,
+        80.5,
+        80.5,
+        81,
+        80.5,
+        80.5,
+        80.5
+      ]
+    },
+    "bob-waitress": {
+      "file": "characters/bob-waitress.webp",
+      "cell": [
+        41,
+        76
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ]
+    },
+    "crew-waiter": {
+      "file": "characters/crew-waiter.webp",
+      "cell": [
+        46,
+        83
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        82.5,
+        82,
+        82.5,
+        82.5,
+        82.5,
+        82.5,
+        81.5,
+        79.5,
+        79.5,
+        81,
+        79.5,
+        80
+      ]
+    },
+    "bald-waiter": {
+      "file": "characters/bald-waiter.webp",
+      "cell": [
+        45,
+        74
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        72.5,
+        72.5,
+        72.5,
+        73,
+        73,
+        73,
+        71,
+        71.5,
+        71,
+        70.5,
+        70.5,
+        70.5
+      ]
+    },
+    "strong-waiter": {
+      "file": "characters/strong-waiter.webp",
+      "cell": [
+        49,
+        82
+      ],
+      "poses": [
+        "stand",
+        "walk-1",
+        "walk-2",
+        "tray-stand",
+        "tray-walk-1",
+        "tray-walk-2"
+      ],
+      "heights": [
+        80.5,
+        81,
+        81,
+        80.5,
+        81,
+        81,
+        78.5,
+        79,
+        79,
+        78.5,
+        79,
+        79
+      ]
+    }
+  },
+  "furniture": {
+    "bench-front": {
+      "file": "furniture/bench-front.webp",
+      "size": [
+        65,
+        80
+      ],
+      "frontX": 23.0
+    },
+    "bench-back": {
+      "file": "furniture/bench-back.webp",
+      "size": [
+        63,
+        73
+      ],
+      "frontX": 23.0
+    },
+    "table": {
+      "file": "furniture/table.webp",
+      "size": [
+        69,
+        50
+      ],
+      "frontX": 41.75,
+      "topCentre": [
+        34.5,
+        21
+      ],
+      "topHeight": 23
+    },
+    "stool": {
+      "file": "furniture/stool.webp",
+      "size": [
+        32,
+        29
+      ],
+      "frontX": 15.75
+    },
+    "till": {
+      "file": "furniture/till.webp",
+      "size": [
+        81,
+        84
+      ],
+      "frontX": 29.5
+    },
+    "drinks": {
+      "file": "furniture/drinks.webp",
+      "size": [
+        78,
+        86
+      ],
+      "frontX": 49.0
+    },
+    "fan": {
+      "file": "furniture/fan.webp",
+      "size": [
+        26,
+        63
+      ],
+      "frontX": 10.5
+    },
+    "crate": {
+      "file": "furniture/crate.webp",
+      "size": [
+        33,
+        33
+      ],
+      "frontX": 14.25
+    },
+    "kitchen-kerosene-stove": {
+      "file": "furniture/kitchen-kerosene-stove.webp",
+      "size": [
+        93,
+        89
+      ],
+      "frontX": 54.75
+    },
+    "kitchen-gas-burner": {
+      "file": "furniture/kitchen-gas-burner.webp",
+      "size": [
+        110,
+        95
+      ],
+      "frontX": 62.0
+    },
+    "kitchen-steel-kitchen": {
+      "file": "furniture/kitchen-steel-kitchen.webp",
+      "size": [
+        123,
+        127
+      ],
+      "frontX": 87.75
+    },
+    "table-one": {
+      "file": "furniture/table-one.webp",
+      "size": [
+        39,
+        36
+      ],
+      "frontX": 19.0,
+      "topCentre": [
+        19.5,
+        9.75
+      ],
+      "topHeight": 23
+    },
+    "table-two": {
+      "file": "furniture/table-two.webp",
+      "size": [
+        50,
+        42
+      ],
+      "frontX": 24.25,
+      "topCentre": [
+        25.0,
+        12.5
+      ],
+      "topHeight": 23
+    },
+    "table-four": {
+      "file": "furniture/table-four.webp",
+      "size": [
+        69,
+        52
+      ],
+      "frontX": 34.25,
+      "topCentre": [
+        34.5,
+        17.25
+      ],
+      "topHeight": 23
+    },
+    "table-six": {
+      "file": "furniture/table-six.webp",
+      "size": [
+        94,
+        65
+      ],
+      "frontX": 38.5,
+      "topCentre": [
+        47.0,
+        23.5
+      ],
+      "topHeight": 23
+    },
+    "stool-round": {
+      "file": "furniture/stool-round.webp",
+      "size": [
+        24,
+        21
+      ],
+      "frontX": 12.0,
+      "seatHeight": 11.0,
+      "seatWidth": 22.0
+    },
+    "booth-short-front": {
+      "file": "furniture/booth-short-front.webp",
+      "size": [
+        67,
+        75
+      ],
+      "frontX": 24.5
+    },
+    "booth-short-back": {
+      "file": "furniture/booth-short-back.webp",
+      "size": [
+        65,
+        69
+      ],
+      "frontX": 43.5
+    },
+    "napkin-set": {
+      "file": "furniture/napkin-set.webp",
+      "size": [
+        52,
+        43
+      ],
+      "frontX": 29.25
+    },
+    "booth-three-front": {
+      "file": "furniture/booth-three-front.webp",
+      "size": [
+        107,
+        85
+      ],
+      "frontX": 18.25,
+      "seatHeight": 11
+    },
+    "booth-three-back": {
+      "file": "furniture/booth-three-back.webp",
+      "size": [
+        111,
+        86
+      ],
+      "frontX": 14.25,
+      "seatHeight": 11
+    },
+    "booth-table-three": {
+      "file": "furniture/booth-table-three.webp",
+      "size": [
+        110,
+        77
+      ],
+      "frontX": 29.5,
+      "topCentre": [
+        53.5,
+        33.7
+      ],
+      "topHeight": 23
+    },
+    "table-long": {
+      "file": "furniture/table-long.webp",
+      "size": [
+        77,
+        51
+      ],
+      "frontX": 34.25,
+      "topCentre": [
+        38.0,
+        22.0
+      ],
+      "topHeight": 23
+    },
+    "table-long-six": {
+      "file": "furniture/table-long-six.webp",
+      "size": [
+        105,
+        75
+      ],
+      "frontX": 76.0,
+      "topCentre": [
+        52.0,
+        31.0
+      ],
+      "topHeight": 23
+    },
+    "grid-table-six": {
+      "file": "furniture/grid-table-six.webp",
+      "size": [
+        116,
+        66
+      ],
+      "frontX": 76.75,
+      "topCentre": [
+        58.2,
+        30.8
+      ],
+      "topHeight": 23
+    },
+    "grid-table-four": {
+      "file": "furniture/grid-table-four.webp",
+      "size": [
+        91,
+        50
+      ],
+      "frontX": 45.0,
+      "topCentre": [
+        45.5,
+        24.2
+      ],
+      "topHeight": 23
+    },
+    "grid-table-two": {
+      "file": "furniture/grid-table-two.webp",
+      "size": [
+        68,
+        45
+      ],
+      "frontX": 33.5,
+      "topCentre": [
+        34.2,
+        18.8
+      ],
+      "topHeight": 23
+    },
+    "grid-table-one": {
+      "file": "furniture/grid-table-one.webp",
+      "size": [
+        44,
+        38
+      ],
+      "frontX": 21.5,
+      "topCentre": [
+        22.2,
+        12.0
+      ],
+      "topHeight": 23
+    },
+    "booth-grid-front": {
+      "file": "furniture/booth-grid-front.webp",
+      "size": [
+        90,
+        75
+      ],
+      "frontX": 68.25,
+      "seatHeight": 11
+    },
+    "booth-grid-end": {
+      "file": "furniture/booth-grid-end.webp",
+      "size": [
+        25,
+        43
+      ],
+      "frontX": 3.0
+    },
+    "booth-grid-back": {
+      "file": "furniture/booth-grid-back.webp",
+      "size": [
+        92,
+        77
+      ],
+      "frontX": 69.5,
+      "seatHeight": 11
+    },
+    "round-table": {
+      "file": "furniture/round-table.webp",
+      "size": [
+        81,
+        51
+      ],
+      "frontX": 39.75,
+      "topCentre": [
+        40.5,
+        21
+      ],
+      "topHeight": 23
+    },
+    "cushion-stool": {
+      "file": "furniture/cushion-stool.webp",
+      "size": [
+        26,
+        35
+      ],
+      "frontX": 12.5
+    },
+    "screen": {
+      "file": "furniture/screen.webp",
+      "size": [
+        68,
+        88
+      ],
+      "frontX": 43.25
+    },
+    "trolley": {
+      "file": "furniture/trolley.webp",
+      "size": [
+        63,
+        82
+      ],
+      "frontX": 25.25
+    },
+    "tea-counter": {
+      "file": "furniture/tea-counter.webp",
+      "size": [
+        92,
+        89
+      ],
+      "frontX": 69.25
+    },
+    "tea-till": {
+      "file": "furniture/tea-till.webp",
+      "size": [
+        80,
+        73
+      ],
+      "frontX": 58.25
+    },
+    "bamboo": {
+      "file": "furniture/bamboo.webp",
+      "size": [
+        39,
+        66
+      ],
+      "frontX": 17.25
+    },
+    "lantern": {
+      "file": "furniture/lantern.webp",
+      "size": [
+        25,
+        77
+      ],
+      "frontX": 13.75
+    },
+    "kitchen-charcoal-stove": {
+      "file": "furniture/kitchen-charcoal-stove.webp",
+      "size": [
+        105,
+        102
+      ],
+      "frontX": 70.25
+    },
+    "kitchen-steam-cabinet": {
+      "file": "furniture/kitchen-steam-cabinet.webp",
+      "size": [
+        117,
+        115
+      ],
+      "frontX": 90.75
+    },
+    "kitchen-dim-sum-kitchen": {
+      "file": "furniture/kitchen-dim-sum-kitchen.webp",
+      "size": [
+        133,
+        147
+      ],
+      "frontX": 97.75
+    },
+    "round-one": {
+      "file": "furniture/round-one.webp",
+      "size": [
+        33,
+        39
+      ],
+      "frontX": 16.0,
+      "topCentre": [
+        16.5,
+        8.25
+      ],
+      "topHeight": 23
+    },
+    "round-two": {
+      "file": "furniture/round-two.webp",
+      "size": [
+        42,
+        41
+      ],
+      "frontX": 20.5,
+      "topCentre": [
+        21.0,
+        10.5
+      ],
+      "topHeight": 23
+    },
+    "round-four": {
+      "file": "furniture/round-four.webp",
+      "size": [
+        64,
+        47
+      ],
+      "frontX": 31.5,
+      "topCentre": [
+        32.0,
+        16.0
+      ],
+      "topHeight": 23
+    },
+    "round-six": {
+      "file": "furniture/round-six.webp",
+      "size": [
+        92,
+        54
+      ],
+      "frontX": 30.25,
+      "topCentre": [
+        46.0,
+        23.0
+      ],
+      "topHeight": 23
+    },
+    "red-stool": {
+      "file": "furniture/red-stool.webp",
+      "size": [
+        26,
+        22
+      ],
+      "frontX": 12.5,
+      "seatHeight": 11.0,
+      "seatWidth": 26.0
+    },
+    "tea-side-table": {
+      "file": "furniture/tea-side-table.webp",
+      "size": [
+        44,
+        49
+      ],
+      "frontX": 22.0
+    },
+    "small-screen": {
+      "file": "furniture/small-screen.webp",
+      "size": [
+        53,
+        71
+      ],
+      "frontX": 50.0
+    },
+    "potted-bamboo": {
+      "file": "furniture/potted-bamboo.webp",
+      "size": [
+        36,
+        74
+      ],
+      "frontX": 17.25
+    }
+  },
+  "walls": {
+    "wall-windows": {
+      "file": "walls/wall-windows.webp",
+      "size": [
+        240,
+        128
+      ]
+    },
+    "wall-kitchen": {
+      "file": "walls/wall-kitchen.webp",
+      "size": [
+        240,
+        128
+      ]
+    },
+    "wall-windows-teak": {
+      "file": "walls/wall-windows-teak.webp",
+      "size": [
+        240,
+        128
+      ]
+    },
+    "wall-kitchen-teak": {
+      "file": "walls/wall-kitchen-teak.webp",
+      "size": [
+        240,
+        128
+      ]
+    },
+    "wall-lattice": {
+      "file": "walls/wall-lattice.webp",
+      "size": [
+        240,
+        128
+      ]
+    },
+    "wall-steamers": {
+      "file": "walls/wall-steamers.webp",
+      "size": [
+        240,
+        128
+      ]
+    }
+  },
+  "dishes": {
+    "milk-tea": {
+      "file": "dishes/milk-tea.webp",
+      "size": [
+        132,
+        113
+      ]
+    },
+    "lemon-tea": {
+      "file": "dishes/lemon-tea.webp",
+      "size": [
+        82,
+        155
+      ]
+    },
+    "yuenyeung": {
+      "file": "dishes/yuenyeung.webp",
+      "size": [
+        132,
+        113
+      ]
+    },
+    "red-bean-ice": {
+      "file": "dishes/red-bean-ice.webp",
+      "size": [
+        86,
+        160
+      ]
+    },
+    "pineapple-bun": {
+      "file": "dishes/pineapple-bun.webp",
+      "size": [
+        137,
+        116
+      ]
+    },
+    "egg-tart": {
+      "file": "dishes/egg-tart.webp",
+      "size": [
+        129,
+        107
+      ]
+    },
+    "butter-toast": {
+      "file": "dishes/butter-toast.webp",
+      "size": [
+        142,
+        116
+      ]
+    },
+    "french-toast": {
+      "file": "dishes/french-toast.webp",
+      "size": [
+        149,
+        128
+      ]
+    },
+    "macaroni": {
+      "file": "dishes/macaroni.webp",
+      "size": [
+        142,
+        124
+      ]
+    },
+    "egg-noodles": {
+      "file": "dishes/egg-noodles.webp",
+      "size": [
+        141,
+        124
+      ]
+    },
+    "har-gow": {
+      "file": "dishes/har-gow.webp",
+      "size": [
+        154,
+        151
+      ]
+    },
+    "siu-mai": {
+      "file": "dishes/siu-mai.webp",
+      "size": [
+        154,
+        151
+      ]
+    },
+    "char-siu-bao": {
+      "file": "dishes/char-siu-bao.webp",
+      "size": [
+        154,
+        151
+      ]
+    },
+    "cheung-fun": {
+      "file": "dishes/cheung-fun.webp",
+      "size": [
+        174,
+        128
+      ]
+    },
+    "chicken-feet": {
+      "file": "dishes/chicken-feet.webp",
+      "size": [
+        162,
+        126
+      ]
+    },
+    "spring-rolls": {
+      "file": "dishes/spring-rolls.webp",
+      "size": [
+        174,
+        129
+      ]
+    },
+    "sponge-cake": {
+      "file": "dishes/sponge-cake.webp",
+      "size": [
+        153,
+        153
+      ]
+    },
+    "pu-erh": {
+      "file": "dishes/pu-erh.webp",
+      "size": [
+        168,
+        160
+      ]
+    }
+  },
+  "dishIcons": {
+    "milk-tea": {
+      "file": "dishes/milk-tea-small.webp",
+      "size": [
+        17,
+        15
+      ]
+    },
+    "lemon-tea": {
+      "file": "dishes/lemon-tea-small.webp",
+      "size": [
+        8,
+        16
+      ]
+    },
+    "yuenyeung": {
+      "file": "dishes/yuenyeung-small.webp",
+      "size": [
+        17,
+        15
+      ]
+    },
+    "red-bean-ice": {
+      "file": "dishes/red-bean-ice-small.webp",
+      "size": [
+        9,
+        16
+      ]
+    },
+    "pineapple-bun": {
+      "file": "dishes/pineapple-bun-small.webp",
+      "size": [
+        17,
+        14
+      ]
+    },
+    "egg-tart": {
+      "file": "dishes/egg-tart-small.webp",
+      "size": [
+        17,
+        14
+      ]
+    },
+    "butter-toast": {
+      "file": "dishes/butter-toast-small.webp",
+      "size": [
+        17,
+        14
+      ]
+    },
+    "french-toast": {
+      "file": "dishes/french-toast-small.webp",
+      "size": [
+        17,
+        15
+      ]
+    },
+    "macaroni": {
+      "file": "dishes/macaroni-small.webp",
+      "size": [
+        17,
+        15
+      ]
+    },
+    "egg-noodles": {
+      "file": "dishes/egg-noodles-small.webp",
+      "size": [
+        17,
+        15
+      ]
+    },
+    "har-gow": {
+      "file": "dishes/har-gow-small.webp",
+      "size": [
+        16,
+        16
+      ]
+    },
+    "siu-mai": {
+      "file": "dishes/siu-mai-small.webp",
+      "size": [
+        16,
+        16
+      ]
+    },
+    "char-siu-bao": {
+      "file": "dishes/char-siu-bao-small.webp",
+      "size": [
+        16,
+        16
+      ]
+    },
+    "cheung-fun": {
+      "file": "dishes/cheung-fun-small.webp",
+      "size": [
+        17,
+        13
+      ]
+    },
+    "chicken-feet": {
+      "file": "dishes/chicken-feet-small.webp",
+      "size": [
+        17,
+        13
+      ]
+    },
+    "spring-rolls": {
+      "file": "dishes/spring-rolls-small.webp",
+      "size": [
+        17,
+        13
+      ]
+    },
+    "sponge-cake": {
+      "file": "dishes/sponge-cake-small.webp",
+      "size": [
+        16,
+        16
+      ]
+    },
+    "pu-erh": {
+      "file": "dishes/pu-erh-small.webp",
+      "size": [
+        17,
+        16
+      ]
+    }
+  },
+  "portraits": {
+    "ming": {
+      "file": "portraits/ming.webp",
+      "size": [
+        166,
+        203
+      ]
+    },
+    "ling": {
+      "file": "portraits/ling.webp",
+      "size": [
+        155,
+        176
+      ]
+    },
+    "fai": {
+      "file": "portraits/fai.webp",
+      "size": [
+        168,
+        186
+      ]
+    },
+    "keung": {
+      "file": "portraits/keung.webp",
+      "size": [
+        201,
+        196
+      ]
+    },
+    "fei": {
+      "file": "portraits/fei.webp",
+      "size": [
+        201,
+        192
+      ]
+    },
+    "boss-lady": {
+      "file": "portraits/boss-lady.webp",
+      "size": [
+        168,
+        192
+      ]
+    },
+    "wai": {
+      "file": "portraits/wai.webp",
+      "size": [
+        145,
+        186
+      ]
+    },
+    "jan": {
+      "file": "portraits/jan.webp",
+      "size": [
+        147,
+        190
+      ]
+    },
+    "cheung": {
+      "file": "portraits/cheung.webp",
+      "size": [
+        191,
+        196
+      ]
+    },
+    "yin": {
+      "file": "portraits/yin.webp",
+      "size": [
+        167,
+        185
+      ]
+    },
+    "biu": {
+      "file": "portraits/biu.webp",
+      "size": [
+        174,
+        188
+      ]
+    },
+    "fung": {
+      "file": "portraits/fung.webp",
+      "size": [
+        162,
+        190
+      ]
+    },
+    "chung": {
+      "file": "portraits/chung.webp",
+      "size": [
+        183,
+        193
+      ]
+    },
+    "tsui": {
+      "file": "portraits/tsui.webp",
+      "size": [
+        156,
+        182
+      ]
+    },
+    "lin": {
+      "file": "portraits/lin.webp",
+      "size": [
+        161,
+        182
+      ]
+    },
+    "mui": {
+      "file": "portraits/mui.webp",
+      "size": [
+        166,
+        174
+      ]
+    },
+    "kwai": {
+      "file": "portraits/kwai.webp",
+      "size": [
+        168,
+        178
+      ]
+    },
+    "fuk": {
+      "file": "portraits/fuk.webp",
+      "size": [
+        181,
+        172
+      ]
+    },
+    "ngau": {
+      "file": "portraits/ngau.webp",
+      "size": [
+        210,
+        186
+      ]
+    }
+  }
+}

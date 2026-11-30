@@ -1,0 +1,25 @@
+{
+  "pack": "ui",
+  "detail": 2,
+  "characters": {},
+  "furniture": {},
+  "walls": {
+    "bare-windows": {
+      "file": "walls/bare-windows.webp",
+      "size": [
+        240,
+        128
+      ]
+    },
+    "bare-kitchen": {
+      "file": "walls/bare-kitchen.webp",
+      "size": [
+        240,
+        128
+      ]
+    }
+  },
+  "dishes": {},
+  "dishIcons": {},
+  "portraits": {}
+}
